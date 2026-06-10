@@ -34,10 +34,12 @@ Each principle folder contains:
 ## ▶️ Running Examples
 
 ```bash
-# Example for any principle file
-npx ts-node SRP/code-smell.ts
-npx ts-node SRP/single-responsibility.ts
+# Example for any principle file (run from the repo root)
+npm run example -- 02-solid/SRP/code-smell.ts
+npm run example -- 02-solid/SRP/single-responsibility.ts
 ```
+
+Each principle's fixed implementation is proven by a `*.test.ts` file in its folder — run them all with `npm test`.
 
 ---
 

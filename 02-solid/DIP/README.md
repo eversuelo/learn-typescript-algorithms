@@ -61,9 +61,11 @@ class UserService {
 ## ▶️ How to Run the Examples
 
 ```bash
-npx ts-node code-smell.ts
-npx ts-node dependency-inversion.ts
+npm run example -- 02-solid/DIP/code-smell.ts
+npm run example -- 02-solid/DIP/dependency-inversion.ts
 ```
+
+The fixed implementation is proven by [`dependency-inversion.test.ts`](./dependency-inversion.test.ts) — run all proof tests with `npm test`.
 
 ---
 

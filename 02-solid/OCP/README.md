@@ -63,11 +63,13 @@ Each discount rule lives in its own class. `DiscountService` never needs to chan
 
 ```bash
 # Run the code smell (violates OCP)
-npx ts-node code-smell.ts
+npm run example -- 02-solid/OCP/code-smell.ts
 
 # Run the correct OCP implementation
-npx ts-node open-closed.ts
+npm run example -- 02-solid/OCP/open-closed.ts
 ```
+
+The fixed implementation is proven by [`open-closed.test.ts`](./open-closed.test.ts) — run all proof tests with `npm test`.
 
 ---
 

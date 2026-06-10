@@ -50,9 +50,11 @@ class Robot implements Workable          { ... }  // ✅ only works
 ## ▶️ How to Run the Examples
 
 ```bash
-npx ts-node code-smell.ts
-npx ts-node interface-segregation.ts
+npm run example -- 02-solid/ISP/code-smell.ts
+npm run example -- 02-solid/ISP/interface-segregation.ts
 ```
+
+The fixed implementation is proven by [`interface-segregation.test.ts`](./interface-segregation.test.ts) — run all proof tests with `npm test`.
 
 ---
 

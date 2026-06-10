@@ -60,11 +60,13 @@ Each class has **one reason to change**.
 
 ```bash
 # Run the code smell (violates SRP)
-npx ts-node code-smell.ts
+npm run example -- 02-solid/SRP/code-smell.ts
 
 # Run the correct SRP implementation
-npx ts-node single-responsibility.ts
+npm run example -- 02-solid/SRP/single-responsibility.ts
 ```
+
+The fixed implementation is proven by [`single-responsibility.test.ts`](./single-responsibility.test.ts) — run all proof tests with `npm test`.
 
 ---
 
@@ -80,9 +82,9 @@ Other side effects are:
 - Writes to a file
 - Sends a request to a server
 - Modifies a global variable
-- Concurrence + Parallelism can create multiples issues in code, for exampel Side Effects
+- Concurrency + parallelism can amplify side effects (e.g. two tasks mutating shared state)
 
-## Concurrence + Parallelism Avoiding Side Effectrs
+See the full definition and examples in the [Terminology glossary](../Terminology.md#-side-effects).
 
 ## 📚 Further Reading
 

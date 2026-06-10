@@ -52,9 +52,11 @@ class Penguin implements Bird       { ... }   // ✅ can move, doesn't claim to 
 ## ▶️ How to Run the Examples
 
 ```bash
-npx ts-node code-smell.ts
-npx ts-node liskov-substitution.ts
+npm run example -- 02-solid/LSP/code-smell.ts
+npm run example -- 02-solid/LSP/liskov-substitution.ts
 ```
+
+The fixed implementation is proven by [`liskov-substitution.test.ts`](./liskov-substitution.test.ts) — run all proof tests with `npm test`.
 
 ---
 
