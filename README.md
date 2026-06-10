@@ -52,6 +52,14 @@ npm test
 npm run check
 ```
 
+Each section also has its own `package.json`, so you can run commands from inside any section folder:
+
+```bash
+cd 02-solid
+npm test                                          # only this section's tests
+npm run example -- SRP/single-responsibility.ts   # paths relative to the section
+```
+
 > Tests use [Vitest](https://vitest.dev/) — native ESM + TypeScript with zero config, and a Jest-compatible API (Jest is still common in legacy codebases; everything you learn here transfers).
 
 ---
