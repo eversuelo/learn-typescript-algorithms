@@ -1,0 +1,21 @@
+{
+  "name": "learn-advanced-typescript",
+  "version": "1.0.0",
+  "description": "A structured learning path: Clean Code, SOLID, Advanced TypeScript, Best Practices, Upgrade Projects, and Technical Debt — every lesson with a bad-practice example and its best-practice fix.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "example": "tsx",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "ts-morph": "^26.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.0.0"
+  }
+}
