@@ -1,7 +1,7 @@
 // Correct SRP Example: Separate validation and persistence responsibilities
 
 // Validation class – only responsible for validating user data
-class UserValidator {
+export class UserValidator {
   private emailRegex = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 
   isValid(data: { name: string; email: string }): boolean {
@@ -12,7 +12,7 @@ class UserValidator {
 }
 
 // Persistence class – only responsible for saving user data
-class UserRepository {
+export class UserRepository {
   private storage: Array<{ name: string; email: string }> = [];
 
   save(data: { name: string; email: string }): void {
@@ -22,7 +22,7 @@ class UserRepository {
 }
 
 // Service class – orchestrates validation and persistence using the two single‑responsibility classes
-class UserService {
+export class UserService {
   private validator = new UserValidator();
   private repository = new UserRepository();
 
@@ -37,5 +37,3 @@ class UserService {
 // Example usage
 const service = new UserService();
 service.createUser({ name: 'Bob', email: 'bob@example.com' });
-
-export {};

@@ -73,4 +73,11 @@
     const maxClassesPerStudent = 6;
 
 
+    // Demo: the good names read like a sentence — no decoding required
+    console.log('Files to delete:', filesToDelete);
+    console.log(`Today is ${today.toDateString()} — ${elapsedDays} elapsed days, ${daysSinceModification} since last modification.`);
+    console.log(`${firstName} ${lastName} manages ${numberOfFilesInDirectory} files and allows ${maxClassesPerStudent} classes per student.`);
+
 })();
+
+export {};

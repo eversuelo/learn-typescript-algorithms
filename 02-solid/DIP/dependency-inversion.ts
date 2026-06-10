@@ -2,19 +2,19 @@
 // Swapping the database or injecting a mock for tests requires zero changes to UserService.
 
 // Abstraction (interface) — the contract both sides depend on
-interface Database {
+export interface Database {
   save(data: object): void;
 }
 
 // Low-level detail: a real MySQL implementation
-class MySQLDatabase implements Database {
+export class MySQLDatabase implements Database {
   save(data: object): void {
     console.log('Saving to MySQL:', data);
   }
 }
 
 // Low-level detail: an in-memory implementation (great for tests)
-class InMemoryDatabase implements Database {
+export class InMemoryDatabase implements Database {
   private storage: object[] = [];
 
   save(data: object): void {
@@ -24,7 +24,7 @@ class InMemoryDatabase implements Database {
 }
 
 // High-level module: depends only on the Database abstraction
-class UserService {
+export class UserService {
   constructor(private db: Database) {} // ✅ injected dependency
 
   createUser(name: string): void {
@@ -38,5 +38,3 @@ const inMemoryService = new UserService(new InMemoryDatabase());
 
 mysqlService.createUser('Alice');    // Saving to MySQL
 inMemoryService.createUser('Bob');   // Saving to memory
-
-export {};

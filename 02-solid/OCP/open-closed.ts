@@ -1,37 +1,37 @@
 // ✅ Correct OCP Implementation: Open for extension, closed for modification.
 // To add a new discount type, just create a new class — no existing code is touched.
 
-interface DiscountStrategy {
+export interface DiscountStrategy {
   getDiscount(): number;
 }
 
-class RegularDiscount implements DiscountStrategy {
+export class RegularDiscount implements DiscountStrategy {
   getDiscount(): number {
     return 5;
   }
 }
 
-class PremiumDiscount implements DiscountStrategy {
+export class PremiumDiscount implements DiscountStrategy {
   getDiscount(): number {
     return 15;
   }
 }
 
-class VipDiscount implements DiscountStrategy {
+export class VipDiscount implements DiscountStrategy {
   getDiscount(): number {
     return 30;
   }
 }
 
 // ✅ Adding a new type only requires creating a new class below — nothing above changes.
-class SuperVipDiscount implements DiscountStrategy {
+export class SuperVipDiscount implements DiscountStrategy {
   getDiscount(): number {
     return 50;
   }
 }
 
 // Orchestrator: depends on the abstraction, not on concrete implementations
-class DiscountService {
+export class DiscountService {
   constructor(private strategy: DiscountStrategy) {}
 
   getDiscount(): number {
@@ -49,5 +49,3 @@ console.log('Regular discount:   ', regularService.getDiscount());    // 5
 console.log('Premium discount:   ', premiumService.getDiscount());    // 15
 console.log('VIP discount:       ', vipService.getDiscount());        // 30
 console.log('Super VIP discount: ', superVipService.getDiscount());   // 50
-
-export {};
