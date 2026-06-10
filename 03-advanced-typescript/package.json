@@ -1,0 +1,11 @@
+{
+  "name": "section-03-advanced-typescript",
+  "private": true,
+  "type": "module",
+  "description": "Run commands from inside this section: npm run example -- <subtopic>/<file>.ts | npm test",
+  "scripts": {
+    "example": "tsx",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p .."
+  }
+}
