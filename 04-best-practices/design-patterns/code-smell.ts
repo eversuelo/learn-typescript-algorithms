@@ -85,7 +85,7 @@ function tickSmell(newPrice: number): void {
 console.log('Cost:', shippingCostSmell('fedex', 2), '| ETA:', deliveryEtaSmell('fedex'));
 console.log('Track:', trackingUrlSmell('fedex', 'AB123'));
 console.log('Pay:', payInvoiceSmell(19.99, 'usd'));
-console.log('Refund:', payRefundSmell(19.99, 'usd')); // 1999.0000000000002 cents 😱
+console.log('Refund:', payRefundSmell(19.99, 'usd')); // 1998.9999999999998 cents 😱
 tickSmell(103);
 tickSmell(108);
 
