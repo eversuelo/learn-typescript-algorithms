@@ -1,0 +1,11 @@
+{
+  "name": "section-05-upgrade-projects",
+  "private": true,
+  "type": "module",
+  "description": "Run commands from inside this section: npm run example -- <subtopic>/<file>.ts",
+  "scripts": {
+    "example": "tsx",
+    "test": "vitest run --passWithNoTests",
+    "typecheck": "tsc --noEmit -p .."
+  }
+}
